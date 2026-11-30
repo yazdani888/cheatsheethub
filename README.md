@@ -64,10 +64,25 @@ Markdown headers, links, tables, code blocks, formatting, and GitHub-friendly sy
 
 👉 [Open Markdown Cheat Sheet](https://cheatsheethub.netlify.app/markdown-syntax)
 
+### 🧱 Markdown Code Blocks
+Fenced code blocks, inline code, language hints, and syntax highlighting in Markdown.
+
+👉 [Open Markdown Code Blocks Cheat Sheet](https://cheatsheethub.netlify.app/markdown-code-blocks)
+
+### ➖ Markdown Underline & Tabs
+How to underline text and work with tabs/indentation in Markdown across different renderers.
+
+👉 [Open Markdown Underline & Tabs Cheat Sheet](https://cheatsheethub.netlify.app/markdown-underline-tabs)
+
 ### ⌨️ VS Code Shortcuts
 Useful Visual Studio Code keyboard shortcuts for navigation, multi-cursor editing, selection, and productivity.
 
 👉 [Open VS Code Shortcuts](https://cheatsheethub.netlify.app/vscode-shortcuts)
+
+### 🖱️ VS Code Multi-Cursor & Multi-Line Editing
+Multi-cursor selection, multi-line editing, and related productivity shortcuts in VS Code.
+
+👉 [Open VS Code Multi-Cursor Cheat Sheet](https://cheatsheethub.netlify.app/vscode-multiple-cursors)
 
 ---
 
@@ -97,7 +112,10 @@ Current reference cards cover:
 - Docker commands
 - SQL commands
 - Markdown syntax
+- Markdown code blocks
+- Markdown underline & tabs
 - VS Code keyboard shortcuts
+- VS Code multi-cursor & multi-line editing
 
 More developer reference cards can be added over time.
 
@@ -181,13 +199,28 @@ The collection can grow over time based on useful developer workflows and real s
 
 **Markdown Syntax:** https://cheatsheethub.netlify.app/markdown-syntax
 
+**Markdown Code Blocks:** https://cheatsheethub.netlify.app/markdown-code-blocks
+
+**Markdown Underline & Tabs:** https://cheatsheethub.netlify.app/markdown-underline-tabs
+
 **VS Code Shortcuts:** https://cheatsheethub.netlify.app/vscode-shortcuts
+
+**VS Code Multi-Cursor:** https://cheatsheethub.netlify.app/vscode-multiple-cursors
 
 ---
 
 ## 📄 License
 
 See the repository for project usage and licensing information.
+
+---
+
+## 🔗 Related Projects
+
+Other tools built by the same developer:
+
+- **[SysPulse](https://syspulse.pro)** — A lightweight Windows security monitor that sends instant Telegram alerts for new processes, startup changes, USB connections, and CPU/RAM/disk anomalies
+- **[GoImageKit](https://goimagekit.com)** — Free online image tools (compress, convert, resize, QR codes, JSON formatter, and more)
 
 ---
 
